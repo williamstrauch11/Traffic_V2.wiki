@@ -2,6 +2,7 @@ Our Lane Ahead
 - 2 Functions
     - Look at the lane ahead to drive
     - Look at the car in front of us to drive
+    - Passively notice other cars behavior in front of our follow car, MAYBE (only if we are an attentive driver)
 
 Adjacent Lanes Ahead
 - 2 Functions
